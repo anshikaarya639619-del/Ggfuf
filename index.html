@@ -67,6 +67,41 @@ header{background:rgba(7,9,12,.88);backdrop-filter:blur(18px);border-bottom:1px 
 footer{background:#07090c;border-color:#343a3d}
 @media(prefers-reduced-motion:reduce){.avatar:before,.avatar:after{animation:none}}
 
+
+/* MOTION SYSTEM — premium controlled rotations */
+@keyframes orbit360{to{transform:rotate(360deg)}}
+@keyframes orbitReverse{to{transform:rotate(-360deg)}}
+@keyframes floatSoft{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
+@keyframes shineSweep{0%{background-position:-200% 0}100%{background-position:200% 0}}
+@keyframes pulseGlow{0%,100%{box-shadow:0 0 0 #d9b56b00}50%{box-shadow:0 0 22px #d9b56b35}}
+@keyframes slowTilt{0%,100%{transform:perspective(900px) rotateY(-1deg)}50%{transform:perspective(900px) rotateY(1deg)}}
+@keyframes ringOrbit{to{transform:rotate(360deg)}}
+.hero .eyebrow{display:inline-block;animation:floatSoft 4s ease-in-out infinite}
+.hero .redline{position:relative;overflow:hidden}
+.hero .redline:after,.cta .button:after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,transparent 15%,#fff8 50%,transparent 85%);background-size:200% 100%;animation:shineSweep 4s linear infinite}
+.hero h1{animation:floatSoft 6s ease-in-out infinite}
+.tile{animation:slowTilt 8s ease-in-out infinite;transform-origin:center;transition:transform .45s ease,box-shadow .45s ease,border-color .45s ease}
+.tile:nth-child(3n+1){animation-delay:-1.5s}.tile:nth-child(3n+2){animation-delay:-4s}
+.tile:hover{transform:translateY(-5px) scale(1.018) rotateY(0deg);box-shadow:0 12px 30px #0009,0 0 20px #d9b56b33;border-color:#d9b56b}
+.tilebrand{animation:pulseGlow 5s ease-in-out infinite}
+.day{animation:floatSoft 5s ease-in-out infinite}
+.avatar{animation:pulseGlow 4s ease-in-out infinite}
+.profile-actions a,.navbtn,.sort,.topic-chip,.button{transition:transform .3s ease,box-shadow .3s ease,filter .3s ease}
+.profile-actions a:hover,.navbtn:hover,.sort:hover,.topic-chip:hover,.button:hover{transform:translateY(-3px) scale(1.025);box-shadow:0 7px 20px #d9b56b33;filter:brightness(1.08)}
+.sectionhead h2{animation:floatSoft 7s ease-in-out infinite}
+.cta{animation:pulseGlow 6s ease-in-out infinite}
+.communitynote h3,.correction-panel h3{background:linear-gradient(90deg,#f6e4b4,#c69b56,#f6e4b4);background-size:200% auto;background-clip:text;-webkit-background-clip:text;color:transparent;animation:shineSweep 7s linear infinite}
+.topic-chip{position:relative;overflow:hidden}
+.topic-chip:after{content:"";position:absolute;inset:-50%;border:1px solid #d9b56b44;border-radius:50%;transform:rotate(0deg);transition:transform .8s ease}
+.topic-chip:hover:after{transform:rotate(180deg)}
+.saveStory{transition:transform .35s ease,background .35s ease}
+.saveStory:hover{transform:rotate(-8deg) scale(1.12)}
+.cardlinks a{transition:transform .3s ease,background .3s ease}
+.cardlinks a:hover{transform:scale(1.07);background:#302719}
+input,textarea{transition:border-color .3s ease,box-shadow .3s ease}
+input:focus,textarea:focus{box-shadow:0 0 14px #d9b56b22}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;scroll-behavior:auto!important;transition:none!important}}
+
 </style>
 </head>
 <body>
