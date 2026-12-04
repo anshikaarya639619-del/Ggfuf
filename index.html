@@ -229,28 +229,20 @@ footer{background:#051114;border-color:#285052;color:#7f9d98}
 }
 
 
-/* Fast diagonal hail streaks with fiery rocket-like trails */
+/* Fast diagonal hail — clean ice pellets, no rocket/fire trails */
 body::before,body::after{content:"";position:fixed;inset:-420px -180px 0 -180px;pointer-events:none;z-index:4;background-repeat:repeat;will-change:transform}
-body::before{
- opacity:.92;background-size:170px 210px;
- background-image:
- radial-gradient(ellipse 3px 5px at 16px 18px,#fff 0 55%,#d8f5ff 70%,transparent 100%),
- linear-gradient(112deg,transparent 0 47%,#fff 48%,#bceeff 49%,#ffcf83 50%,#ff7b32 51%,transparent 54%),
- radial-gradient(ellipse 2px 4px at 91px 77px,#fff 0 55%,#d8f5ff 75%,transparent 100%),
- linear-gradient(112deg,transparent 0 47%,#fff 48%,#d8f5ff 49%,#ffb86b 50%,#ff6b2b 51%,transparent 54%),
- radial-gradient(ellipse 3px 5px at 145px 151px,#fff 0 55%,#d8f5ff 75%,transparent 100%);
- animation:rocketHail .72s linear infinite
-}
-body::after{
- opacity:.7;background-size:230px 260px;
- background-image:
- radial-gradient(ellipse 4px 6px at 48px 48px,#fff 0 48%,#d5f3ff 70%,transparent 100%),
- linear-gradient(112deg,transparent 0 46%,#fff 47%,#c8efff 48%,#ffbd73 49%,#ff6428 50%,transparent 54%),
- radial-gradient(ellipse 3px 5px at 174px 188px,#fff 0 50%,#d5f3ff 72%,transparent 100%),
- linear-gradient(112deg,transparent 0 46%,#fff 47%,#c8efff 48%,#ffbd73 49%,#ff6428 50%,transparent 54%);
- animation:rocketHail .48s linear infinite;animation-delay:-.2s
-}
-@keyframes rocketHail{from{transform:translate3d(-90px,-280px,0)}to{transform:translate3d(145px,100vh,0)}}
+body::before{opacity:.88;background-size:170px 210px;background-image:
+radial-gradient(ellipse 3px 5px at 16px 18px,#fff 0 55%,#d8f5ff 70%,transparent 100%),
+radial-gradient(ellipse 2px 4px at 91px 77px,#fff 0 55%,#d8f5ff 75%,transparent 100%),
+radial-gradient(ellipse 3px 5px at 145px 151px,#fff 0 55%,#d8f5ff 75%,transparent 100%),
+radial-gradient(ellipse 2px 3px at 54px 180px,#fff 0 55%,#d8f5ff 75%,transparent 100%);
+animation:diagonalHail .72s linear infinite}
+body::after{opacity:.65;background-size:230px 260px;background-image:
+radial-gradient(ellipse 4px 6px at 48px 48px,#fff 0 48%,#d5f3ff 70%,transparent 100%),
+radial-gradient(ellipse 3px 5px at 174px 188px,#fff 0 50%,#d5f3ff 72%,transparent 100%),
+radial-gradient(ellipse 2px 4px at 112px 112px,#fff 0 50%,#d5f3ff 72%,transparent 100%);
+animation:diagonalHail .48s linear infinite;animation-delay:-.2s}
+@keyframes diagonalHail{from{transform:translate3d(-90px,-280px,0)}to{transform:translate3d(145px,100vh,0)}}
 @media(prefers-reduced-motion:reduce){body::before,body::after{animation:none;opacity:.25}}
 </style>
 </head>
