@@ -329,4 +329,24 @@ animation:diagonalHail .48s linear infinite;animation-delay:-.2s}
  if(correctionForm)correctionForm.addEventListener('submit',async e=>{e.preventDefault();const day=document.getElementById('correctionDay').value.trim(),details=document.getElementById('correctionText').value.trim(),source=document.getElementById('correctionSource').value.trim();if(!day||!details){correctionStatus.textContent='Day और सुधार की जानकारी भरें।';return;}const message='GORAKHPUR 365 — FACT CHECK / CORRECTION\nReel / Day: '+day+'\nSuggested correction: '+details+'\nSource: '+(source||'लिंक उपलब्ध नहीं');try{await navigator.clipboard.writeText(message);correctionStatus.textContent='सुधार कॉपी हो गया। Instagram DM खुलेगा — Paste करके Send करें।';}catch(err){correctionStatus.textContent='Clipboard उपलब्ध नहीं। Browser की copy सुविधा इस्तेमाल करें: '+message;}window.open('https://ig.me/m/gorakhpur_365_an','_blank','noopener');});
  paintSaved();apply();
 })();
+
+ // Tap-triggered GORAKHPUR_365_AN pop-up burst: 10 quick flashes in 1 second.
+ document.addEventListener('pointerdown', event => {
+   if (event.target.closest('.gkp-tap-pop')) return;
+   const x = Math.min(Math.max(event.clientX, 95), window.innerWidth - 95);
+   const y = Math.min(Math.max(event.clientY, 35), window.innerHeight - 35);
+   let count = 0;
+   const flash = () => {
+     const pop = document.createElement('div');
+     pop.className = 'gkp-tap-pop';
+     pop.textContent = 'GORAKHPUR_365_AN';
+     pop.style.cssText = 'position:fixed;left:'+x+'px;top:'+y+'px;transform:translate(-50%,-50%);z-index:99999;padding:7px 11px;border:1px solid #62e6cf;border-radius:7px;background:rgba(4,25,28,.96);color:#cafff4;font:900 12px Arial,sans-serif;letter-spacing:.04em;box-shadow:0 0 18px #62e6cf88;pointer-events:none;white-space:nowrap';
+     document.body.appendChild(pop);
+     setTimeout(()=>pop.remove(),75);
+     count++;
+     if(count < 10) setTimeout(flash,100);
+   };
+   flash();
+ }, {passive:true});
+
 </script></body></html>
