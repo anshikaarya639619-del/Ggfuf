@@ -2,7 +2,7 @@
 <html lang="hi">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#080808">
+<meta name="theme-color" content="#061316">
 <meta name="description" content="GORAKHPUR 365 — One City. Countless Stories. गोरखपुर के मोहल्लों, इतिहास और पहचान की 365 कहानियाँ।">
 <meta property="og:title" content="GORAKHPUR 365 — One City. Countless Stories.">
 <meta property="og:description" content="365 दिन · 365 कहानियाँ · गोरखपुर की पहचान, दुनिया के नाम।">
@@ -101,6 +101,135 @@ footer{background:#07090c;border-color:#343a3d}
 input,textarea{transition:border-color .3s ease,box-shadow .3s ease}
 input:focus,textarea:focus{box-shadow:0 0 14px #d9b56b22}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;scroll-behavior:auto!important;transition:none!important}}
+
+
+/* NEW VISUAL IDENTITY — MIDNIGHT TEAL / CHAMPAGNE EDITORIAL */
+:root{
+ --bg:#061316;--gold:#62e6cf;--gold2:#d9fff5;--red:#ff896f;
+ --white:#effaf7;--muted:#91aaa7;--line:#244448;--max:1120px;
+ --accent:#62e6cf;--accent-soft:#b8fff0;--surface:#0b2024;--surface2:#102b30;
+}
+html{background:#061316}
+body{
+ background:
+ radial-gradient(ellipse at 12% 0%,#174a4c88 0%,transparent 36%),
+ radial-gradient(ellipse at 88% 18%,#17405066 0%,transparent 34%),
+ linear-gradient(145deg,#061316 0%,#081b20 48%,#071316 100%);
+ color:#effaf7;
+}
+header{background:rgba(5,18,21,.82);border-bottom:1px solid #62e6cf44;box-shadow:0 8px 30px #0005}
+.brand{color:#f1fffb;text-shadow:0 0 18px #62e6cf55}
+.brand span{color:#62e6cf}
+.navlinks{color:#a9c5c0}
+.navbtn,.profile-actions a,.button.outline{
+ border-color:#62e6cf88;color:#bafff1;background:rgba(10,39,42,.55)
+}
+.profile{
+ background:linear-gradient(110deg,#10292dcc,#0a1b20cc);
+ border-color:#62e6cf33;box-shadow:inset 0 1px #ffffff08
+}
+.avatar{
+ border-color:#62e6cf;background:radial-gradient(circle at 50% 42%,#28635e 0%,#102c30 55%,#061316 80%);
+ box-shadow:0 0 28px #42d9c455,inset 0 0 20px #62e6cf22
+}
+.avatar strong{color:#c9fff4;text-shadow:0 0 10px #62e6cf,0 0 25px #62e6cf88}
+.avatar:before{border-top-color:#d9fff5;border-right-color:#62e6cf;border-bottom-color:#ff987f;filter:drop-shadow(0 0 6px #62e6cf)}
+.avatar:after{border-color:#8adbd099;box-shadow:0 0 14px #62e6cf44}
+.stats{color:#b7cfca}.stats b{color:#f1fffb}
+.bio{color:#c2d7d2}.bio b{color:#72ead6}
+.hero{
+ background:radial-gradient(ellipse at 50% 24%,#2bd7bd26 0%,#1d607044 27%,transparent 67%);
+}
+.eyebrow{color:#78ecd9}
+.hero h1{
+ color:#e0fff7;
+ background:linear-gradient(180deg,#ffffff 0%,#a9f8e9 48%,#4ac9b6 100%);
+ background-clip:text;-webkit-background-clip:text;-webkit-text-fill-color:transparent;
+ text-shadow:0 0 22px #62e6cf55,0 0 48px #2da99b44;filter:none
+}
+.hero p{color:#b4cbc6}
+.redline{background:linear-gradient(90deg,#ff987f,#62e6cf);box-shadow:0 0 18px #62e6cf55}
+.sectionhead h2{color:#effaf7}
+.sectionhead p,.topic-subtitle{color:#9eb8b3}
+.reelgrid{gap:9px}
+.tile{
+ background:
+ radial-gradient(ellipse at 50% 35%,#1c5c5c 0%,#12373b 34%,#0a1d21 76%),
+ linear-gradient(145deg,#153c40,#081619);
+ border:1px solid #34716e;border-radius:8px;
+ box-shadow:inset 0 1px #ffffff12,0 10px 28px #0004;
+}
+.tile:before{background:linear-gradient(135deg,#ffffff12,transparent 36%,#0007)}
+.tilebrand{color:#a9fff0;text-shadow:0 0 10px #62e6cf88,0 1px 0 #073b3a}
+.day{
+ background:linear-gradient(180deg,#f3fffb 0%,#9df5e4 46%,#3ab8a7 100%);
+ background-clip:text;-webkit-background-clip:text;
+ filter:drop-shadow(0 2px 1px #063b37) drop-shadow(0 0 12px #62e6cf77)
+}
+.caption{color:#f0fffb;text-shadow:0 2px 8px #0009}
+.tagline{color:#8fe7d7}
+.views{color:#e5fff8}
+.cardlinks a{background:#071b1dcc;border-color:#62e6cf88;color:#cafff4}
+.cardlinks a:hover{background:#174c4c}
+.saveStory{background:#071b1de8;border-color:#62e6cf88;color:#cafff4}
+.saveStory[aria-pressed="true"]{background:#9bf4e4;color:#06201f}
+.toolsbar .searchbox,.searchbox{background:#0b2226;border-color:#39716c;color:#8ef0dc}
+.searchbox input{color:#f1fffb}.searchbox input::placeholder{color:#7f9e99}
+.sort{background:#10272b;border-color:#31565a;color:#c5d9d5}
+.sort.active,.topic-chip.active{
+ background:linear-gradient(135deg,#baffef,#49cbb8);color:#06201f;border-color:#8df4e1
+}
+.topic-explorer{
+ background:linear-gradient(125deg,#102d30,#0a1c20);
+ border-color:#34716b;box-shadow:0 12px 35px #0004
+}
+.topic-title{color:#9ff8e8}
+.topic-chip{background:#0b2024;border-color:#3a6968;color:#c8e8e1}
+.editorial-note{background:#10272b;border-color:#62e6cf;color:#b9d4ce}
+.cta{
+ background:linear-gradient(125deg,#143a3b,#0b1e22 65%,#152c32);
+ border-color:#4d958a;box-shadow:0 16px 42px #0005,inset 0 1px #ffffff12
+}
+.cta h2{color:#aaffef}.cta p{color:#bed2ce}
+.button{
+ background:linear-gradient(135deg,#cafff1,#55d7c2 65%,#2b9f98);
+ color:#05201f;box-shadow:0 5px 20px #39cdb455
+}
+.button.outline{background:transparent;color:#aaffef;border-color:#62e6cf}
+.community{
+ background:linear-gradient(180deg,#0c2226,#061316);
+ border-color:#2d5c5d
+}
+.storyform,.communitynote,.correction-panel{
+ background:linear-gradient(145deg,#123035,#0a1c20);
+ border-color:#39736d;box-shadow:0 14px 34px #0005,inset 0 1px #ffffff0b
+}
+.storyform label,.correction-panel label{color:#d6f3eb}
+.storyform input,.storyform textarea,.correction-panel input,.correction-panel textarea{
+ background:#07191d;border-color:#315a5c;color:#f0fffb
+}
+.storyform input:focus,.storyform textarea:focus,.correction-panel input:focus,.correction-panel textarea:focus,.searchbox:focus-within{
+ border-color:#62e6cf;box-shadow:0 0 0 2px #62e6cf25,0 0 18px #62e6cf22
+}
+.communitynote h3,.correction-panel h3{
+ color:#aaffef;background:linear-gradient(90deg,#e4fff8,#62e6cf,#ffab91);
+ background-size:200% auto;background-clip:text;-webkit-background-clip:text
+}
+.communitynote p,.correction-panel p{color:#bad0ca}
+.privacyhint{border-color:#31565a;color:#8ca9a4}
+.correction{
+ background:radial-gradient(ellipse at 50% 0%,#2bcab51c,transparent 65%);
+ border-color:#2d5c5d
+}
+footer{background:#051114;border-color:#285052;color:#7f9d98}
+.profile-actions a:hover,.navbtn:hover,.sort:hover,.topic-chip:hover,.button:hover{
+ box-shadow:0 8px 24px #46d9c444;filter:brightness(1.1)
+}
+@media(max-width:650px){
+ .reelgrid{gap:5px}
+ .tile{border-radius:5px}
+ .profile{background:linear-gradient(110deg,#10292d,#0a1b20)}
+}
 
 </style>
 </head>
