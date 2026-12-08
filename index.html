@@ -330,9 +330,11 @@ animation:diagonalHail .48s linear infinite;animation-delay:-.2s}
 })();
 
 
- // Tap-triggered scattered word burst: 10 flying labels in 1 second.
+ // One tap creates exactly 10 SUDHA labels, staggered across 1 second.
  document.addEventListener('pointerdown', event => {
-   if (event.target.closest('.gkp-tap-pop')) return;
+   if (event.target instanceof Element && event.target.closest('.gkp-tap-pop')) return;
+   const tapX = event.clientX;
+   const tapY = event.clientY;
    for (let i = 0; i < 10; i++) {
      setTimeout(() => {
        const pop = document.createElement('div');
@@ -342,7 +344,7 @@ animation:diagonalHail .48s linear infinite;animation-delay:-.2s}
        const distance = 65 + Math.random() * 190;
        const dx = Math.cos(angle) * distance;
        const dy = Math.sin(angle) * distance;
-       pop.style.cssText = 'position:fixed;left:'+event.clientX+'px;top:'+event.clientY+'px;transform:translate(-50%,-50%);z-index:99999;padding:6px 9px;border:1px solid #62e6cf;border-radius:7px;background:rgba(4,25,28,.94);color:#cafff4;font:900 11px Arial,sans-serif;letter-spacing:.04em;box-shadow:0 0 16px #62e6cf88;pointer-events:none;white-space:nowrap;opacity:1;transition:transform .55s ease-out,opacity .55s ease-out';
+       pop.style.cssText = 'position:fixed;left:'+tapX+'px;top:'+tapY+'px;transform:translate(-50%,-50%);z-index:99999;padding:6px 9px;border:1px solid #62e6cf;border-radius:7px;background:rgba(4,25,28,.94);color:#cafff4;font:900 11px Arial,sans-serif;letter-spacing:.04em;box-shadow:0 0 16px #62e6cf88;pointer-events:none;white-space:nowrap;opacity:1;transition:transform .55s ease-out,opacity .55s ease-out';
        document.body.appendChild(pop);
        requestAnimationFrame(() => {
          pop.style.transform = 'translate(calc(-50% + '+dx+'px),calc(-50% + '+dy+'px)) rotate('+(Math.random()*70-35)+'deg) scale(.75)';
