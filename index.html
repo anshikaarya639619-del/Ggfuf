@@ -331,8 +331,8 @@ animation:diagonalHail .48s linear infinite;animation-delay:-.2s}
 
 
  // One tap instantly shows 10 separate GORAKHPUR_365_AN labels for clear visibility.
- document.addEventListener('click', event => {
-   if (event.target instanceof Element && event.target.closest('.gkp-tap-pop')) return;
+ document.addEventListener('pointerdown', event => {
+   // Capture taps anywhere on the page, including buttons and other interactive elements.
    const tapX = event.clientX;
    const tapY = event.clientY;
    for (let i = 0; i < 10; i++) {
@@ -351,6 +351,6 @@ animation:diagonalHail .48s linear infinite;animation-delay:-.2s}
      });
      setTimeout(() => pop.remove(), 1000);
    }
- }, {passive:true});
+ }, {passive:true, capture:true});
 
 </script></body></html>
