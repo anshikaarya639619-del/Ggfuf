@@ -330,7 +330,7 @@ animation:diagonalHail .48s linear infinite;animation-delay:-.2s}
 })();
 
 
- // One tap instantly shows 10 separate SUDHA labels for clear visibility.
+ // One tap instantly shows 10 separate GORAKHPUR_365_AN labels for clear visibility.
  document.addEventListener('click', event => {
    if (event.target instanceof Element && event.target.closest('.gkp-tap-pop')) return;
    const tapX = event.clientX;
@@ -338,7 +338,7 @@ animation:diagonalHail .48s linear infinite;animation-delay:-.2s}
    for (let i = 0; i < 10; i++) {
      const pop = document.createElement('div');
      pop.className = 'gkp-tap-pop';
-     pop.textContent = 'SUDHA';
+     pop.textContent = 'GORAKHPUR_365_AN';
      const angle = (Math.PI * 2 * i) / 10;
      const distance = 75 + (i % 2) * 55;
      const dx = Math.cos(angle) * distance;
