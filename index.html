@@ -500,10 +500,70 @@ footer{background:#02070d!important;border-color:#69e7ff44!important;color:#82a9
 @media(max-width:650px){header:after{font-size:7px;letter-spacing:.1em}.hero:before{width:92vw}.reelgrid{gap:6px}.tile{border-radius:6px!important}}
 @media(prefers-reduced-motion:reduce){body:after,.avatar:before,.avatar:after{animation:none!important}}
 
+
+/* STARK INDUSTRIES LAB — full visual rebuild layer */
+:root{--accent:#ffb24a;--accent2:#59e5ff;--gold:#ffbd59;--gold2:#fff0d2;--line:#24465a}
+html,body{background:#05090f!important}
+body{font-family:Inter,Arial,sans-serif!important;background:
+radial-gradient(ellipse at 50% 8%,#173a53 0,transparent 38%),
+radial-gradient(ellipse at 4% 50%,#17283b 0,transparent 30%),
+linear-gradient(160deg,#050910 0%,#091522 48%,#03070c 100%)!important;color:#eaf6ff}
+body:after{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;opacity:.17;background-image:linear-gradient(#4bdcff22 1px,transparent 1px),linear-gradient(90deg,#4bdcff22 1px,transparent 1px);background-size:42px 42px;mask-image:linear-gradient(to bottom,#000,transparent 85%)}
+header{background:rgba(3,9,16,.94)!important;border-bottom:1px solid #45d9ff66!important;box-shadow:0 8px 35px #000a,0 1px #ffffff0b inset!important}
+.brand{font-size:14px;letter-spacing:.16em;color:#eafaff!important;text-shadow:0 0 16px #48dfff99!important}
+.brand span{color:#ffb24a!important}
+.navbtn,.profile-actions a{border:1px solid #4bdcff88!important;background:linear-gradient(135deg,#10283a,#08131f)!important;color:#b9f5ff!important;border-radius:2px!important;box-shadow:inset 0 0 16px #42cfff12,0 0 15px #42cfff16}
+.profile{position:relative;overflow:hidden;background:linear-gradient(115deg,#0d1c2b,#101b28 55%,#08121e)!important;border:1px solid #3b7b91!important;box-shadow:0 18px 55px #0008,inset 0 0 40px #43d8ff0b!important}
+.profile:after{content:"STARK INDUSTRIES  /  PERSONAL COMMAND SYSTEM";position:absolute;right:18px;top:12px;color:#65dfff88;font:800 8px monospace;letter-spacing:.2em}
+.avatar{border:1px solid #ffb24a!important;background:radial-gradient(circle,#fff0cf 0,#ffb24a 7%,#17617c 19%,#081523 62%)!important;box-shadow:0 0 12px #ffb24a,0 0 35px #44dfff77,inset 0 0 24px #fff4!important}
+.avatar:before{inset:-9px!important;border:2px solid transparent!important;border-top-color:#ffb24a!important;border-right-color:#54eaff!important;border-bottom-color:#ffb24a!important;box-shadow:0 0 20px #ffb24a!important}
+.avatar:after{inset:-17px!important;border:1px dashed #54eaff!important;box-shadow:0 0 20px #54eaff66!important}
+.avatar strong{color:#fff!important;text-shadow:0 0 12px #fff,0 0 25px #ffb24a!important}
+.handle{color:#f3fbff;letter-spacing:.02em}
+.stats b{color:#fff!important;text-shadow:0 0 12px #5bdfff66}
+.bio b{color:#ffbf64!important}
+.hero{position:relative;isolation:isolate;overflow:hidden;padding:65px 0 48px!important;background:radial-gradient(ellipse at 50% 42%,#16496b88 0,#0b1a2a88 35%,transparent 72%)!important}
+.hero:before{content:"";position:absolute;width:340px;height:340px;left:50%;top:50%;transform:translate(-50%,-50%);border:1px solid #52dcff33;border-radius:50%;box-shadow:0 0 0 18px #52dcff08,0 0 0 42px #52dcff08,0 0 55px #39cfff22;z-index:-1}
+.hero:after{content:"◈  STARK LAB / CITY INTELLIGENCE  ◈";display:block;margin:22px auto 0;color:#6fe7ff;font:800 9px monospace;letter-spacing:.3em;text-shadow:0 0 12px #43dfff}
+.eyebrow{color:#ffbd59!important;font:900 10px monospace!important;letter-spacing:.28em!important}
+.hero h1{font-size:clamp(42px,8vw,88px)!important;color:#f1fbff!important;background:linear-gradient(180deg,#fff 0%,#bdeeff 45%,#55c8ef 100%);background-clip:text;-webkit-background-clip:text;-webkit-text-fill-color:transparent;text-shadow:0 0 35px #4bdcff66!important;filter:none!important;letter-spacing:-.065em}
+.hero p{color:#b8d0df!important}
+.redline{background:linear-gradient(90deg,#ffb24a,#4bdcff)!important;box-shadow:0 0 20px #4bdcff88}
+.sectionhead h2{font-size:clamp(22px,4vw,30px);color:#f1faff;letter-spacing:.02em}
+.sectionhead p{color:#91adbf!important}
+.reelgrid{gap:12px!important}
+.tile{position:relative;background:linear-gradient(145deg,#142c3d,#0a1724 58%,#07101a)!important;border:1px solid #28617b!important;border-radius:3px!important;box-shadow:inset 0 0 30px #49dfff0b,0 12px 32px #0008!important}
+.tile:after{content:"";position:absolute;inset:7px;border:1px solid #4bdcff28;pointer-events:none}
+.tilebrand{color:#65e4ff!important;text-shadow:0 0 14px #4bdcffaa!important;font-family:monospace;letter-spacing:.16em}
+.day{background:linear-gradient(180deg,#fff 0%,#9deaff 48%,#3aa6d0 100%)!important;background-clip:text!important;-webkit-background-clip:text!important;filter:drop-shadow(0 0 15px #4bdcff88)!important}
+.caption{color:#f4f9ff!important;text-transform:uppercase;letter-spacing:.035em}
+.tagline{color:#ffbf65!important;font-family:monospace!important;letter-spacing:.18em}
+.views{color:#8edcf1!important;font-family:monospace}
+.cardlinks a,.saveStory{background:#071522ee!important;border-color:#49d9ff99!important;color:#b9f4ff!important;border-radius:2px!important}
+.searchbox,.topic-explorer,.storyform,.communitynote,.correction-panel,.cta{background:linear-gradient(145deg,#102638,#081522)!important;border:1px solid #28617b!important;border-radius:3px!important;box-shadow:inset 0 0 25px #4bdcff0a,0 15px 38px #0008!important}
+.topic-title{color:#ffbd59!important;font-family:monospace}
+.topic-chip,.sort{background:#0a1b2a!important;border:1px solid #32637a!important;color:#c8e9f4!important;border-radius:2px!important}
+.topic-chip.active,.sort.active{background:linear-gradient(110deg,#ffbd59,#ff8c42)!important;color:#111!important;border-color:#ffcf82!important}
+.editorial-note{background:#102638!important;border-color:#ffb24a!important;color:#c5dbe8!important}
+.button{background:linear-gradient(110deg,#ffca73,#ff8c42)!important;color:#10151b!important;border-radius:2px!important;box-shadow:0 0 22px #ffae4a33!important;font-weight:950}
+.button.outline{background:transparent!important;color:#9cecff!important;border:1px solid #4bdcff!important}
+.community,.correction{background:linear-gradient(180deg,#091725,#050a11)!important;border-color:#28617b!important}
+.storyform input,.storyform textarea,.correction-panel input,.correction-panel textarea{background:#06111c!important;border:1px solid #28546b!important;color:#f2fbff!important;border-radius:2px!important}
+footer{background:#03080e!important;border-color:#24516a!important;color:#63899b!important;font-family:monospace;letter-spacing:.18em}
+.lab-console{position:relative;z-index:2;display:grid;grid-template-columns:1.2fr repeat(3,1fr);gap:8px;padding:12px 0 2px}
+.lab-readout{min-height:58px;padding:10px 12px;border:1px solid #28617b;background:linear-gradient(135deg,#102638dd,#07121e);box-shadow:inset 0 0 18px #4bdcff0b;display:flex;flex-direction:column;justify-content:center}
+.lab-readout small{font:800 8px monospace;letter-spacing:.2em;color:#6ddfff}
+.lab-readout b{font:900 12px monospace;color:#effaff;margin-top:5px;letter-spacing:.08em}
+.lab-readout.primary{border-color:#d99745;box-shadow:inset 0 0 20px #ffb24a12,0 0 18px #ffb24a14}
+.lab-readout.primary small{color:#ffbd59}
+@media(max-width:650px){.lab-console{grid-template-columns:1fr 1fr}.lab-readout{min-height:52px;padding:8px}.lab-readout.primary{grid-column:1/-1}.profile:after{font-size:6px;right:9px;top:8px}.hero{padding:48px 0 34px!important}.reelgrid{gap:6px!important}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
 </style>
 </head>
 <body>
 <header><div class="wrap nav"><a class="brand" href="#home">GORAKHPUR <span>365</span></a><nav class="navlinks"><a href="#episodes">REELS</a><a href="#storyTopics">EXPLORE</a><a href="#correctionDesk">CORRECTIONS</a><a href="#about">ABOUT</a><a href="#follow">FOLLOW</a></nav><a class="navbtn" href="https://www.instagram.com/channel/jJvNu_v6GVBCRLiU/" target="_blank" rel="noopener">JOIN CHANNEL ↗</a></div></header>
+<section class="wrap lab-console" aria-label="Stark lab system status"><div class="lab-readout primary"><small>◉ STARK INDUSTRIES / J.A.R.V.I.S.</small><b>GORAKHPUR COMMAND LAB · ONLINE</b></div><div class="lab-readout"><small>CORE REACTOR</small><b>● STABLE / 100%</b></div><div class="lab-readout"><small>CITY NETWORK</small><b>365 STORIES / ACTIVE</b></div><div class="lab-readout"><small>SECURITY</small><b>ENCRYPTED / READY</b></div></section>
 <main id="home">
 <section class="profile"><div class="wrap"><div class="profiletop"><div class="avatar"><strong>365</strong></div><div class="profileinfo"><div class="handle">gorakhpur_365_an</div><div class="stats"><div><b>365</b>दिन</div><div><b>365</b>कहानियाँ</div><div><b>1</b>शहर</div></div></div></div><div class="bio"><b>📍 गोरखपुर, उत्तर प्रदेश 🇮🇳</b><br>👑 एक शहर • अनगिनत अनकही कहानियाँ<br>🏛️ इतिहास | संस्कृति | छिपे हुए राज<br>🎬 365 दिन • 365 कहानियाँ<br>❤️ सच्चे गोरखपुरवासी को शेयर करें!<br>🌍 गोरखपुर की पहचान, दुनिया के नाम!</div><div class="profile-actions"><a href="https://www.instagram.com/channel/jJvNu_v6GVBCRLiU/" target="_blank" rel="noopener">JOIN OFFICIAL CHANNEL ↗</a><a href="https://www.instagram.com/gorakhpur_365_an/" target="_blank" rel="noopener">INSTAGRAM PROFILE ↗</a><a href="#episodes">EXPLORE REELS ↓</a></div></div></section>
 <section class="hero"><div class="wrap"><div class="eyebrow">ONE CITY. COUNTLESS STORIES.</div><h1>GORAKHPUR<br>365</h1><div class="redline"></div><p>गोरखपुर के हर मोहल्ले, हर नाम, हर याद और हर अनकही कहानी की खोज।</p></div></section>
