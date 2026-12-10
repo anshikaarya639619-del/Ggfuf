@@ -435,6 +435,71 @@ footer{background:#040a12;border-color:rgba(117,234,255,.22);color:#7898a8}
 @media(max-width:650px){header:after{font-size:7px;letter-spacing:.17em}.reelgrid{gap:6px}.tile{border-radius:7px}.hero:before{inset:8px 2%}}
 @media(prefers-reduced-motion:reduce){.avatar,.avatar:before,.avatar:after{animation:none!important}*{scroll-behavior:auto!important;transition:none!important}}
 
+
+/* JARVIS / STARK COMMAND DECK — high-visibility interface pass */
+:root{--hud:#69e7ff;--hud2:#159fc8;--huddim:rgba(105,231,255,.22);--hudred:#ff5c68}
+html{background:#03070d!important}
+body{
+ color:#e9faff!important;
+ background:
+  radial-gradient(ellipse at 50% 13%,rgba(17,133,174,.25),transparent 34%),
+  radial-gradient(ellipse at 50% 70%,rgba(7,65,94,.15),transparent 50%),
+  linear-gradient(135deg,#02060c 0%,#071522 48%,#02060b 100%)!important;
+}
+body:before{
+ content:"";position:fixed;inset:0;z-index:0;pointer-events:none;opacity:.23;
+ background-image:linear-gradient(rgba(105,231,255,.08) 1px,transparent 1px),linear-gradient(90deg,rgba(105,231,255,.08) 1px,transparent 1px);
+ background-size:42px 42px;
+ mask-image:linear-gradient(to bottom,black,transparent 82%);
+}
+body:after{
+ content:"";position:fixed;left:0;right:0;top:-20%;height:2px;z-index:20;pointer-events:none;
+ background:linear-gradient(90deg,transparent,var(--hud),#fff,var(--hud),transparent);
+ box-shadow:0 0 18px 4px rgba(105,231,255,.55);
+ opacity:.55;animation:jarvisScan 8s linear infinite;
+}
+@keyframes jarvisScan{to{top:120%}}
+header{background:rgba(2,8,15,.94)!important;border-bottom:1px solid rgba(105,231,255,.48)!important;box-shadow:0 8px 35px #000b,0 1px 18px #159fc833!important;backdrop-filter:blur(22px)}
+header:after{content:"◉ J.A.R.V.I.S. ONLINE  /  GORAKHPUR 365  /  SYSTEM STATUS: ACTIVE";display:block;text-align:center;padding:5px 8px;color:#8ceeff;font:800 8px/1.4 Arial,sans-serif;letter-spacing:.2em;border-top:1px solid #69e7ff22;text-shadow:0 0 10px #69e7ff88}
+.brand{color:#e9fbff!important;text-shadow:0 0 12px #69e7ff88!important;letter-spacing:.16em!important}
+.brand span,.eyebrow{color:#69e7ff!important}
+.navbtn,.profile-actions a{border:1px solid #69e7ff88!important;color:#baf6ff!important;background:linear-gradient(135deg,#0c2638dd,#07121ddd)!important;box-shadow:inset 0 0 14px #69e7ff12,0 0 12px #159fc822}
+.profile{position:relative;background:linear-gradient(120deg,rgba(8,29,44,.94),rgba(3,11,20,.9))!important;border:1px solid #69e7ff55!important;box-shadow:inset 0 0 35px #159fc81a,0 18px 55px #0008!important}
+.profile:before{content:"IDENTITY VERIFIED  •  LOCAL CREATOR NETWORK";display:block;color:#69e7ff99;font:700 8px Arial;letter-spacing:.18em;margin:0 0 16px}
+.profile:after{content:"";position:absolute;right:0;top:0;width:75px;height:75px;border-top:2px solid #69e7ff;border-right:2px solid #69e7ff;filter:drop-shadow(0 0 7px #69e7ff)}
+.avatar{position:relative;background:radial-gradient(circle,#eaffff 0 3%,#69e7ff 4% 9%,#176c8b 10% 22%,#071b2a 48%,#02070d 72%)!important;border:2px solid #a9f5ff!important;box-shadow:0 0 12px #69e7ff,0 0 35px #159fc8aa,inset 0 0 22px #69e7ff66!important}
+.avatar:before{content:"";position:absolute;inset:-9px;border:2px solid transparent;border-top-color:#eaffff;border-right-color:#69e7ff;border-bottom-color:#ff5c68;border-radius:50%;filter:drop-shadow(0 0 7px #69e7ff);animation:reactorSpin 4s linear infinite}
+.avatar:after{content:"";position:absolute;inset:-16px;border:1px dashed #69e7ff99;border-radius:50%;box-shadow:0 0 16px #159fc855;animation:reactorSpinReverse 12s linear infinite}
+@keyframes reactorSpin{to{transform:rotate(360deg)}}@keyframes reactorSpinReverse{to{transform:rotate(-360deg)}}
+.avatar strong{color:#fff!important;text-shadow:0 0 8px #fff,0 0 22px #69e7ff!important}
+.stats b{color:#f2fdff!important;text-shadow:0 0 10px #69e7ff55}
+.hero{position:relative;isolation:isolate;overflow:hidden;background:radial-gradient(ellipse at 50% 45%,#0b4b66aa,transparent 42%)!important}
+.hero:before{content:"";position:absolute;z-index:-1;left:50%;top:50%;width:min(78vw,560px);aspect-ratio:1;transform:translate(-50%,-45%);border:1px solid #69e7ff30;border-radius:50%;box-shadow:0 0 0 18px #69e7ff08,0 0 0 54px #69e7ff06,0 0 55px #159fc822;background:repeating-conic-gradient(from 0deg,#69e7ff33 0deg 1deg,transparent 1deg 15deg);mask-image:radial-gradient(transparent 0 57%,black 58% 58.2%,transparent 58.5% 67%,black 67.2% 67.5%,transparent 68%)}
+.hero:after{content:"STARK SYSTEMS  /  CITY INTELLIGENCE";display:block;color:#69e7ff88;font:700 8px Arial;letter-spacing:.28em;margin-top:20px}
+.hero h1{background:linear-gradient(180deg,#fff 0%,#d7faff 38%,#58d9f4 100%)!important;background-clip:text!important;-webkit-background-clip:text!important;-webkit-text-fill-color:transparent!important;text-shadow:0 0 24px #69e7ff66!important;filter:drop-shadow(0 0 14px #159fc855)!important}
+.hero p{color:#b6dce8!important}
+.redline{background:linear-gradient(90deg,#ff5c68,#69e7ff)!important;box-shadow:0 0 20px #69e7ff88!important}
+.sectionhead h2{color:#e6faff;text-shadow:0 0 16px #69e7ff33}
+.tile{position:relative;background:linear-gradient(145deg,rgba(12,43,61,.98),rgba(2,10,19,.99))!important;border:1px solid #69e7ff66!important;border-radius:9px!important;box-shadow:inset 0 0 24px #159fc822,0 10px 30px #0009!important}
+.tile:after{content:"";position:absolute;inset:6px;border:1px solid #69e7ff22;pointer-events:none}
+.tile:before{background:linear-gradient(135deg,#fff2,transparent 32%,transparent 68%,#69e7ff12)!important}
+.tilebrand{color:#9af0ff!important;text-shadow:0 0 12px #69e7ff!important;letter-spacing:.18em}
+.day{background:linear-gradient(180deg,#fff 0%,#a8f2ff 45%,#259fc7 100%)!important;background-clip:text!important;-webkit-background-clip:text!important;filter:drop-shadow(0 0 13px #69e7ff88)!important}
+.caption{color:#f2fdff!important;text-shadow:0 2px 12px #000}
+.tagline{color:#79dff5!important}
+.cardlinks a,.saveStory{background:#03101ddd!important;border:1px solid #69e7ff88!important;color:#c8f8ff!important;box-shadow:0 0 12px #159fc833}
+.searchbox,.storyform,.communitynote,.correction-panel,.topic-explorer,.cta{background:linear-gradient(135deg,rgba(9,34,50,.96),rgba(3,12,22,.96))!important;border:1px solid #69e7ff55!important;box-shadow:inset 0 0 26px #159fc81c,0 16px 40px #0008!important;backdrop-filter:blur(18px)}
+.storyform input,.storyform textarea,.correction-panel input,.correction-panel textarea{background:#020b14!important;border:1px solid #69e7ff55!important;color:#effcff!important}
+.sort,.topic-chip{background:#061927!important;border:1px solid #69e7ff55!important;color:#c8f8ff!important}
+.sort.active,.topic-chip.active,.button{background:linear-gradient(135deg,#eaffff,#83e9fa 50%,#269fc7)!important;border:1px solid #d7fbff!important;color:#03121c!important;box-shadow:0 0 20px #159fc855!important}
+.button.outline{background:#061927!important;color:#c8f8ff!important;border:1px solid #69e7ff88!important}
+.cta h2,.communitynote h3,.correction-panel h3{color:#a9f2ff!important;text-shadow:0 0 16px #69e7ff66}
+.editorial-note{background:#071c2b!important;border-color:#69e7ff!important}
+footer{background:#02070d!important;border-color:#69e7ff44!important;color:#82a9b8!important}
+.profile-actions a:hover,.navbtn:hover,.sort:hover,.topic-chip:hover,.button:hover{box-shadow:0 0 24px #69e7ff99!important;filter:brightness(1.15);transform:translateY(-2px)}
+@media(max-width:650px){header:after{font-size:7px;letter-spacing:.1em}.hero:before{width:92vw}.reelgrid{gap:6px}.tile{border-radius:6px!important}}
+@media(prefers-reduced-motion:reduce){body:after,.avatar:before,.avatar:after{animation:none!important}}
+
 </style>
 </head>
 <body>
