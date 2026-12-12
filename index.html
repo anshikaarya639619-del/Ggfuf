@@ -136,12 +136,11 @@ footer{border-top-color:#24434d;color:#8faab1}
 #gkpSoundToggle[aria-pressed="false"]{color:#a9b8bd;border-color:#52636a;background:#0b1a20ee}
 #gkpSoundToggle:focus-visible{outline:2px solid #9af0e9;outline-offset:3px}
 
-/* Floating WhatsApp contact button */
-.whatsapp-float{position:fixed;left:16px;bottom:16px;z-index:10001;width:56px;height:56px;display:grid;place-items:center;border-radius:50%;background:#25D366;color:#fff;border:2px solid #b9ffd0;box-shadow:0 5px 22px #0009,0 0 18px #25d36666;transition:transform .18s ease,box-shadow .18s ease}
-.whatsapp-float:hover{transform:scale(1.08);box-shadow:0 7px 26px #000a,0 0 24px #25d36699}
-.whatsapp-float svg{width:30px;height:30px;fill:currentColor}
+/* Draggable floating WhatsApp contact button */
+.whatsapp-float{position:fixed;left:16px;top:50%;z-index:10001;width:56px;height:56px;display:grid;place-items:center;border-radius:50%;background:#25D366;color:#fff;border:2px solid #b9ffd0;box-shadow:0 5px 22px #0009,0 0 18px #25d36666;touch-action:none;cursor:grab;user-select:none;-webkit-user-select:none}
+.whatsapp-float:active{cursor:grabbing}
+.whatsapp-float svg{width:30px;height:30px;fill:currentColor;pointer-events:none}
 .whatsapp-float:focus-visible{outline:3px solid #fff;outline-offset:4px}
-@media(max-width:650px){.whatsapp-float{left:13px;bottom:13px;width:52px;height:52px}}
 </style>
 </head>
 <body>
