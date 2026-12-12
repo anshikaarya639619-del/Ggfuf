@@ -268,10 +268,20 @@ footer{border-top-color:#24434d;color:#8faab1}
    else {tone(520,.045,.018,0,'triangle');}
  }
  toggle.addEventListener('click',()=>{enabled=!enabled;try{localStorage.setItem('gkp365_sound_v1',enabled?'on':'off')}catch(e){}paint();cue('toggle');});
- document.addEventListener('click',e=>{
+ document.addEventListener('pointerdown',e=>{
+   if(!enabled)return;
    if(e.target.closest('#gkpSoundToggle'))return;
-   const el=e.target.closest('button,a,.topic-chip,.sort,.saveStory');if(!el)return;
-   cue(/submit|copy|send|save|share/i.test(el.textContent||'')?'click':'click');
+   const el=e.target.closest('.stark-avatar,button,a,.topic-chip,.sort,.saveStory');
+   if(!el)return;
+   if(el.classList.contains('stark-avatar')){
+     // Signature reactor/armor activation sound on the creator emblem.
+     tone(180,.20,.045,0,'sawtooth');
+     tone(520,.16,.035,.07,'triangle');
+     tone(1040,.22,.028,.16,'sine');
+     tone(1560,.12,.018,.25,'sine');
+   }else{
+     cue('click');
+   }
  },true);
  const successText=['formStatus','correctionStatus','shareStatus'];
  successText.forEach(id=>{const el=document.getElementById(id);if(!el)return;new MutationObserver(()=>{if(/कॉपी हो गया|कॉपी हो गया!|सुझाव कॉपी|सुधार कॉपी|सफल/i.test(el.textContent||''))cue('success')}).observe(el,{childList:true,subtree:true,characterData:true});});
