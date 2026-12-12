@@ -135,6 +135,13 @@ footer{border-top-color:#24434d;color:#8faab1}
 #gkpSoundToggle{position:fixed;right:14px;bottom:14px;z-index:10000;border:1px solid #4b9b9b;border-radius:30px;background:#092630ee;color:#baf8f1;padding:10px 14px;font:800 10px Arial,sans-serif;letter-spacing:.1em;box-shadow:0 4px 18px #0008;backdrop-filter:blur(8px);cursor:pointer}
 #gkpSoundToggle[aria-pressed="false"]{color:#a9b8bd;border-color:#52636a;background:#0b1a20ee}
 #gkpSoundToggle:focus-visible{outline:2px solid #9af0e9;outline-offset:3px}
+
+/* Floating WhatsApp contact button */
+.whatsapp-float{position:fixed;left:16px;bottom:16px;z-index:10001;width:56px;height:56px;display:grid;place-items:center;border-radius:50%;background:#25D366;color:#fff;border:2px solid #b9ffd0;box-shadow:0 5px 22px #0009,0 0 18px #25d36666;transition:transform .18s ease,box-shadow .18s ease}
+.whatsapp-float:hover{transform:scale(1.08);box-shadow:0 7px 26px #000a,0 0 24px #25d36699}
+.whatsapp-float svg{width:30px;height:30px;fill:currentColor}
+.whatsapp-float:focus-visible{outline:3px solid #fff;outline-offset:4px}
+@media(max-width:650px){.whatsapp-float{left:13px;bottom:13px;width:52px;height:52px}}
 </style>
 </head>
 <body>
@@ -288,4 +295,6 @@ footer{border-top-color:#24434d;color:#8faab1}
  successText.forEach(id=>{const el=document.getElementById(id);if(!el)return;new MutationObserver(()=>{if(/कॉपी हो गया|कॉपी हो गया!|सुझाव कॉपी|सुधार कॉपी|सफल/i.test(el.textContent||''))cue('success')}).observe(el,{childList:true,subtree:true,characterData:true});});
  paint();
 })();
-</script></body></html>
+</script><a class="whatsapp-float" href="https://wa.me/918808068931" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp पर संपर्क करें" title="WhatsApp पर संपर्क करें">
+<svg viewBox="0 0 32 32" role="img" aria-hidden="true"><path d="M16.02 3.2A12.65 12.65 0 0 0 5.16 22.34L3.4 28.8l6.62-1.73A12.7 12.7 0 1 0 16.02 3.2Zm0 23.1c-1.97 0-3.9-.53-5.58-1.54l-.4-.24-3.93 1.03 1.05-3.83-.26-.42a10.45 10.45 0 1 1 9.12 5Zm5.74-7.83c-.31-.16-1.84-.91-2.13-1.02-.29-.1-.5-.16-.71.16-.21.31-.82 1.02-1 1.23-.19.21-.37.24-.68.08-.31-.16-1.32-.49-2.51-1.55-.93-.83-1.56-1.85-1.74-2.16-.18-.31-.02-.48.14-.64.14-.14.31-.37.47-.55.16-.18.21-.31.31-.52.1-.21.05-.39-.03-.55-.08-.16-.71-1.71-.97-2.34-.26-.61-.52-.53-.71-.54h-.6c-.21 0-.55.08-.84.39-.29.31-1.1 1.08-1.1 2.63s1.13 3.05 1.29 3.26c.16.21 2.22 3.39 5.38 4.75.75.32 1.34.51 1.8.65.76.24 1.45.21 2 .13.61-.09 1.84-.75 2.1-1.47.26-.73.26-1.34.18-1.47-.08-.13-.29-.21-.6-.37Z"/></svg>
+</a></body></html>
