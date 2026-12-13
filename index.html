@@ -278,6 +278,19 @@ footer{border-color:var(--theme-line);color:var(--theme-muted)}
 .whatsapp-float{box-shadow:0 5px 22px #0009,0 0 18px color-mix(in srgb,var(--theme-accent) 55%,transparent)}
 @media(prefers-reduced-motion:reduce){html,body,header,.community,.correction,.cta,.tile,.storyform,.communitynote,.correction-panel,.topic-explorer,.editorial-note{transition:none}}
 
+
+/* Animated text colour synced with the rotating site themes */
+:root { --text: #fff8ea; --muted: #d8d0bd; }
+body, body *:not(svg):not(path):not(i):not(.fa):not([class*="icon"]) {
+  transition: color .35s ease, -webkit-text-fill-color .35s ease;
+}
+
+
+/* Keep typography colours visibly responsive to each theme */
+h1, h2, h3, h4, h5, h6, a, .brand, .logo, .nav a, .section-title {
+  transition: color .35s ease, -webkit-text-fill-color .35s ease;
+}
+
 </style>
 </head>
 <body>
