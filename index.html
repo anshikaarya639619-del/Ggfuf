@@ -307,6 +307,17 @@ body,body *{text-shadow:none!important}
 
 .creator-avatar{overflow:hidden!important;padding:0!important;background:#050505!important;border:0!important;box-shadow:none!important}
 .creator-avatar img{display:block;width:100%;height:100%;object-fit:cover;border-radius:50%}
+
+/* Continuous 360-degree profile logo rotation */
+.creator-avatar img{
+  animation:gkpDpSpin 8s linear infinite;
+  transform-origin:center;
+  will-change:transform;
+}
+@keyframes gkpDpSpin{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){
+  .creator-avatar img{animation:none}
+}
 </style>
 </head>
 <body>
