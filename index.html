@@ -240,6 +240,44 @@ footer{border-top-color:#355347;color:#B9B49F}
   .whatsapp-float { animation: none !important; }
 }
 
+
+/* GORAKHPUR 365 — rotating 30-colour theme palette */
+:root {
+  --theme-bg:#102B24; --theme-panel:#0B211B; --theme-card:#263D30;
+  --theme-accent:#E6A23C; --theme-soft:#FFF2D8; --theme-line:#355347;
+  --theme-text:#FFF8EA; --theme-muted:#B9B49F; --theme-hot:#C94C36;
+}
+html,body,header,.community,.correction,.cta,.tile,.storyform,.communitynote,.correction-panel,.topic-explorer,.editorial-note {
+  transition:background-color 1.15s ease,border-color 1.15s ease,color 1.15s ease,box-shadow 1.15s ease;
+}
+body,html{background:var(--theme-bg)}
+body{color:var(--theme-text)}
+header{background:var(--theme-panel);border-color:var(--theme-line)}
+.brand span,.eyebrow,.bio b,.topic-title{color:var(--theme-accent)}
+.navbtn,.profile-actions a{border-color:var(--theme-accent);color:var(--theme-soft)}
+.profile{border-color:var(--theme-line)}
+.avatar{border-color:var(--theme-accent);background:radial-gradient(circle,var(--theme-card),var(--theme-bg) 72%)}
+.hero{background:radial-gradient(ellipse at 50% 25%,color-mix(in srgb,var(--theme-accent) 15%,transparent),transparent 65%)}
+.hero h1{color:var(--theme-soft);text-shadow:0 2px 0 var(--theme-hot),0 0 20px color-mix(in srgb,var(--theme-accent) 45%,transparent)}
+.hero p,.cta p,.bio,.communitynote p,.correction-panel p{color:var(--theme-muted)}
+.redline{background:var(--theme-hot)}
+.tile{background:radial-gradient(ellipse at 50% 48%,var(--theme-card),var(--theme-panel) 78%);border-color:var(--theme-line)}
+.tilebrand,.tagline{color:var(--theme-soft)}
+.day{background:linear-gradient(180deg,var(--theme-soft),var(--theme-accent));background-clip:text;-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.cardlinks a,.saveStory{border-color:var(--theme-accent);color:var(--theme-soft);background:var(--theme-panel)}
+.cta,.storyform,.communitynote,.correction-panel,.topic-explorer,.editorial-note{background:var(--theme-panel);border-color:var(--theme-line)}
+.cta h2,.communitynote h3,.correction-panel h3{color:var(--theme-accent)}
+.button{background:linear-gradient(180deg,var(--theme-soft),var(--theme-accent));color:var(--theme-bg)}
+.button.outline{background:transparent;border-color:var(--theme-accent);color:var(--theme-soft)}
+footer{border-color:var(--theme-line);color:var(--theme-muted)}
+.searchbox,.storyform input,.storyform textarea,.correction-panel input,.correction-panel textarea{border-color:var(--theme-line)}
+.sort,.topic-chip{background:var(--theme-panel);border-color:var(--theme-line);color:var(--theme-text)}
+.sort.active,.topic-chip.active{background:var(--theme-accent);border-color:var(--theme-accent);color:var(--theme-bg)}
+.storyform input,.storyform textarea,.correction-panel input,.correction-panel textarea{background:var(--theme-bg);color:var(--theme-text)}
+.community,.correction{border-color:var(--theme-line)}
+.whatsapp-float{box-shadow:0 5px 22px #0009,0 0 18px color-mix(in srgb,var(--theme-accent) 55%,transparent)}
+@media(prefers-reduced-motion:reduce){html,body,header,.community,.correction,.cta,.tile,.storyform,.communitynote,.correction-panel,.topic-explorer,.editorial-note{transition:none}}
+
 </style>
 </head>
 <body>
@@ -393,6 +431,54 @@ footer{border-top-color:#355347;color:#B9B49F}
  successText.forEach(id=>{const el=document.getElementById(id);if(!el)return;new MutationObserver(()=>{if(/कॉपी हो गया|कॉपी हो गया!|सुझाव कॉपी|सुधार कॉपी|सफल/i.test(el.textContent||''))cue('success')}).observe(el,{childList:true,subtree:true,characterData:true});});
  paint();
 })();
+
+/* Auto-cycle through 30 distinct accessible colour themes every 2 seconds */
+(()=> {
+ const themes=[
+  ["#102B24","#0B211B","#263D30","#E6A23C","#FFF2D8","#355347","#FFF8EA","#B9B49F","#C94C36"],
+  ["#10243A","#09182A","#1B3652","#55B8F0","#E4F5FF","#31516C","#F4FAFF","#A9C1D4","#E46B58"],
+  ["#32152F","#210D22","#512448","#F08BCB","#FFF0FA","#70405F","#FFF7FC","#D2AFC6","#F1A34A"],
+  ["#17324D","#0C2035","#244B68","#65D6C4","#E6FFF9","#37677A","#F2FFFC","#A9D1CB","#F0A36B"],
+  ["#3A2414","#25170D","#5A3A20","#E9B44C","#FFF2D1","#765333","#FFF9EB","#D4BE9C","#C65B3C"],
+  ["#241B4B","#171133","#382B69","#B6A0FF","#F2EEFF","#51447E","#FBF9FF","#C2B9DD","#F17A9B"],
+  ["#123B3A","#092927","#1D5550","#7BE0B5","#E9FFF5","#34756B","#F4FFF9","#AED3C5","#E5A34A"],
+  ["#40202A","#29131C","#63313E","#FF9B8A","#FFF0EC","#804B55","#FFF8F5","#D7B5B2","#F2C14E"],
+  ["#1B3040","#10202D","#29495C","#F2C14E","#FFF8DD","#426274","#F8FCFF","#B9C9D0","#E56B6F"],
+  ["#302B20","#1E1B14","#4B4330","#C7D36F","#F8F9E7","#676044","#FFFFF4","#C7C7A5","#D98236"],
+  ["#351C49","#21112F","#4C2C66","#D6A2F0","#FAF0FF","#694C7E","#FFFAFF","#C9B2D4","#F28C78"],
+  ["#103B50","#082738","#19556A","#53D8FB","#E8FAFF","#2E7184","#F4FDFF","#ABD3DE","#FFB36B"],
+  ["#3C241F","#251612","#5B3930","#F4A261","#FFF1E5","#805348","#FFFAF5","#D6B7A9","#D95D39"],
+  ["#193A2D","#0D261C","#28523D","#B8D98A","#F4FFE9","#426B4F","#FCFFF7","#C2D2B1","#E6A23C"],
+  ["#292D55","#191D39","#3C4374","#8FA8FF","#EEF1FF","#555E91","#FAFBFF","#BAC2E2","#F08A9D"],
+  ["#3A1735","#240D20","#5B2850","#F29AC2","#FFF0F7","#784367","#FFF9FC","#D5B1C6","#E8B04A"],
+  ["#173D48","#0B2933","#245765","#9AD7C8","#F0FFF9","#3D7880","#FAFFFD","#B6D2CC","#E6A23C"],
+  ["#39321B","#24200F","#554A27","#F0D36B","#FFF9DB","#76683A","#FFFFF0","#D5C99A","#D76A45"],
+  ["#202C36","#121B25","#344653","#A7DADC","#F1FFFF","#526A74","#FAFFFF","#BDCED0","#EF8354"],
+  ["#482B1E","#2D1A12","#69412D","#E8B07A","#FFF3E7","#8A5D43","#FFFAF4","#D8BCA5","#C85C45"],
+  ["#1A3B55","#0D263B","#27516E","#7BC8F6","#ECF8FF","#3E718E","#F8FCFF","#B4D0E0","#F2A65A"],
+  ["#382B48","#211A30","#514066","#C3A6E8","#F8F0FF","#6D5884","#FFFBFF","#CCBEDA","#E88C75"],
+  ["#17433C","#0B2B26","#246056","#80D6A8","#EDFFF4","#39796A","#F8FFF9","#B5D7C3","#E7A34B"],
+  ["#47212C","#2C131B","#683541","#F28C9B","#FFF0F2","#854C59","#FFFAFB","#D8B6BD","#E8B45B"],
+  ["#263A22","#172516","#3B552F","#C4D96B","#F7FFE8","#5B7447","#FCFFF6","#C8D4A9","#E68B43"],
+  ["#1B3451","#0D2037","#2B4C70","#72D6D0","#EDFFFF","#416C8B","#FAFFFF","#B7D4DA","#F4A261"],
+  ["#402D16","#281B0D","#5C421F","#F6C85F","#FFF7DF","#806034","#FFFCF1","#D7C39A","#D95D39"],
+  ["#302044","#1C122C","#46305F","#D5A6FF","#FAF0FF","#62477B","#FFFBFF","#C8B5D7","#F08B9D"],
+  ["#12404B","#082A34","#1C5B68","#64D9C7","#E9FFFC","#347984","#F7FFFF","#AED3D2","#F2A65A"],
+  ["#3B2929","#251919","#594040","#E6A6A1","#FFF2EF","#765656","#FFFAF8","#D4B9B5","#D9A441"]
+ ];
+ let index=0;
+ const root=document.documentElement;
+ function applyTheme(t){
+  const names=["--theme-bg","--theme-panel","--theme-card","--theme-accent","--theme-soft","--theme-line","--theme-text","--theme-muted","--theme-hot"];
+  names.forEach((name,i)=>root.style.setProperty(name,t[i]));
+  root.dataset.colourTheme=String(index+1);
+ }
+ applyTheme(themes[index]);
+ if(!window.matchMedia("(prefers-reduced-motion: reduce)").matches){
+  window.setInterval(()=>{index=(index+1)%themes.length;applyTheme(themes[index]);},2000);
+ }
+})();
+
 </script><a class="whatsapp-float" href="https://wa.me/918808068931" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp पर संपर्क करें" title="WhatsApp पर संपर्क करें">
 <svg viewBox="0 0 32 32" role="img" aria-hidden="true"><path d="M16.02 3.2A12.65 12.65 0 0 0 5.16 22.34L3.4 28.8l6.62-1.73A12.7 12.7 0 1 0 16.02 3.2Zm0 23.1c-1.97 0-3.9-.53-5.58-1.54l-.4-.24-3.93 1.03 1.05-3.83-.26-.42a10.45 10.45 0 1 1 9.12 5Zm5.74-7.83c-.31-.16-1.84-.91-2.13-1.02-.29-.1-.5-.16-.71.16-.21.31-.82 1.02-1 1.23-.19.21-.37.24-.68.08-.31-.16-1.32-.49-2.51-1.55-.93-.83-1.56-1.85-1.74-2.16-.18-.31-.02-.48.14-.64.14-.14.31-.37.47-.55.16-.18.21-.31.31-.52.1-.21.05-.39-.03-.55-.08-.16-.71-1.71-.97-2.34-.26-.61-.52-.53-.71-.54h-.6c-.21 0-.55.08-.84.39-.29.31-1.1 1.08-1.1 2.63s1.13 3.05 1.29 3.26c.16.21 2.22 3.39 5.38 4.75.75.32 1.34.51 1.8.65.76.24 1.45.21 2 .13.61-.09 1.84-.75 2.1-1.47.26-.73.26-1.34.18-1.47-.08-.13-.29-.21-.6-.37Z"/></svg>
 </a></body></html>
