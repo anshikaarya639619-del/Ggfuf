@@ -204,6 +204,28 @@ footer{border-top-color:#355347;color:#B9B49F}
 .whatsapp-float{background:#25D366}
 @media(max-width:650px){.avatar.stark-avatar{box-shadow:0 0 0 2px #213D30,0 0 14px #E6A23C66,inset 0 0 14px #E6A23C33}}
 
+
+/* Always-moving WhatsApp floating action button */
+.whatsapp-float{
+  animation:whatsappOrbit 2.8s ease-in-out infinite,
+            whatsappGlow 1.8s ease-in-out infinite;
+  transform-origin:50% 50%;
+  will-change:transform,box-shadow;
+}
+@keyframes whatsappOrbit{
+  0%,100%{transform:translateY(0) rotate(-7deg) scale(1)}
+  25%{transform:translateY(-7px) rotate(0deg) scale(1.06)}
+  50%{transform:translateY(0) rotate(7deg) scale(1)}
+  75%{transform:translateY(-5px) rotate(0deg) scale(1.04)}
+}
+@keyframes whatsappGlow{
+  0%,100%{box-shadow:0 5px 22px #0009,0 0 14px #25d36655}
+  50%{box-shadow:0 7px 26px #000b,0 0 26px #25d366bb}
+}
+@media(prefers-reduced-motion:reduce){
+  .whatsapp-float{animation:none}
+}
+
 </style>
 </head>
 <body>
