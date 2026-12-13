@@ -475,7 +475,7 @@ footer{border-color:var(--theme-line);color:var(--theme-muted)}
  }
  applyTheme(themes[index]);
  if(!window.matchMedia("(prefers-reduced-motion: reduce)").matches){
-  window.setInterval(()=>{index=(index+1)%themes.length;applyTheme(themes[index]);},2000);
+  window.setInterval(()=>{index=(index+1)%themes.length;applyTheme(themes[index]);}, 500);
  }
 })();
 
