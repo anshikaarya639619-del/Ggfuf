@@ -291,6 +291,55 @@ h1, h2, h3, h4, h5, h6, a, .brand, .logo, .nav a, .section-title {
   transition: color .35s ease, -webkit-text-fill-color .35s ease;
 }
 
+
+/* CALM PREMIUM REDESIGN — soft ivory, forest green, muted sage */
+:root{--bg:#f3f1e9;--gold:#315b4b;--gold2:#24483b;--red:#9a7352;--white:#263b33;--muted:#68776e;--line:#d9ded5;--max:1120px}
+html{background:#f3f1e9;scroll-behavior:smooth}
+body{background:#f3f1e9!important;color:#263b33!important}
+header{background:rgba(247,247,240,.96)!important;border-bottom:1px solid #d9ded5!important;backdrop-filter:blur(10px)}
+.brand,.brand span{color:#24483b!important;text-shadow:none!important}
+.navlinks{color:#5e7066!important}.navbtn,.profile-actions a{color:#315b4b!important;border-color:#b9c9bd!important;background:#edf2eb}
+.profile{border-color:#d9ded5!important}
+.avatar{border-color:#a9bcae!important;background:radial-gradient(circle,#e2eadf,#f3f1e9 72%)!important;box-shadow:0 0 0 4px #e6ebe3!important}
+.avatar strong{color:#315b4b!important;text-shadow:none!important}
+.stats,.bio,.hero p,.sectionhead p,.cta p,.communitynote p,.correction-panel p{color:#64746a!important}
+.stats b{color:#263b33!important}.bio b{color:#315b4b!important}
+.stark-bio{background:#e8eee6!important;border:1px solid #ccd9ce!important;border-left:3px solid #6e927b!important;box-shadow:none!important;color:#43594c!important}
+.stark-bio .bio-kicker,.stark-bio b{color:#315b4b!important;text-shadow:none!important}
+.hero{background:radial-gradient(ellipse at 50% 15%,#dce8dc 0%,transparent 68%)!important}
+.eyebrow,.topic-title{color:#547763!important}
+.hero h1{color:#24483b!important;text-shadow:none!important}
+.redline{background:#b28b62!important}
+.tile{background:linear-gradient(145deg,#e7ede5,#dce6dc)!important;border:1px solid #cbd8cc!important}
+.tile:before{background:linear-gradient(135deg,#ffffff55,transparent 60%)!important}
+.tilebrand{color:#315b4b!important;text-shadow:none!important}
+.day{background:none!important;-webkit-text-fill-color:#315b4b!important;color:#315b4b!important;filter:none!important;text-shadow:none!important}
+.caption{color:#344b3e!important;text-shadow:none!important}
+.tagline,.views{color:#617367!important;text-shadow:none!important}
+.cardlinks a,.saveStory{background:#f7f8f3!important;color:#315b4b!important;border-color:#b9c9bd!important}
+.saveStory[aria-pressed="true"]{background:#dce9dc!important;color:#24483b!important}
+.toolsbar .searchbox,.storyform,.communitynote,.correction-panel,.topic-explorer,.editorial-note{background:#edf1e9!important;border-color:#d1dbd0!important;color:#43594c!important}
+.searchbox{color:#315b4b!important}.searchbox input{color:#263b33!important}.searchbox input::placeholder{color:#87948a!important}
+.sort,.topic-chip{background:#f7f8f3!important;color:#52685a!important;border-color:#cbd7cb!important}
+.sort.active,.topic-chip.active{background:#315b4b!important;color:#fff!important;border-color:#315b4b!important}
+.topic-subtitle,.privacyhint,footer{color:#78877d!important}
+.editorial-note{border-left-color:#78947e!important}
+.editorial-note strong{color:#315b4b!important}
+.cta{background:#e7ede5!important;border-color:#cbd8cc!important}
+.cta h2,.communitynote h3,.correction-panel h3{color:#315b4b!important}
+.button{background:#315b4b!important;color:#fff!important;box-shadow:none!important}
+.button.outline{background:transparent!important;color:#315b4b!important;border:1px solid #9eb5a3!important}
+.community,.correction{background:#eef1e9!important;border-color:#d9ded5!important}
+.storyform label,.correction-panel label{color:#43594c!important}
+.storyform input,.storyform textarea,.correction-panel input,.correction-panel textarea{background:#fbfcf8!important;border-color:#cbd7cb!important;color:#263b33!important}
+.storyform input:focus,.storyform textarea:focus,.correction-panel input:focus,.correction-panel textarea:focus,.searchbox:focus-within{border-color:#78947e!important;box-shadow:0 0 0 2px #78947e22!important}
+.formstatus,.correction-status,.sharestatus{color:#315b4b!important}
+.privacyhint{border-color:#d9ded5!important}
+footer{border-color:#d9ded5!important}
+.whatsapp-float{box-shadow:0 3px 12px #233b2e22!important}
+body,body *{text-shadow:none!important}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
 </style>
 </head>
 <body>
@@ -378,32 +427,7 @@ h1, h2, h3, h4, h5, h6, a, .brand, .logo, .nav a, .section-title {
 })();
 
 
- // One tap instantly shows 10 separate GORAKHPUR_365_AN labels for clear visibility.
- document.addEventListener('pointerdown', event => {
-   // Capture taps anywhere on the page, including buttons and other interactive elements.
-   const tapX = event.clientX;
-   const tapY = event.clientY;
-   for (let i = 0; i < 10; i++) {
-     const pop = document.createElement('div');
-     pop.className = 'gkp-tap-pop';
-     pop.textContent = 'GORAKHPUR_365_AN';
-     const angle = (Math.PI * 2 * i) / 10;
-     const distance = 75 + (i % 2) * 55;
-     const dx = Math.cos(angle) * distance;
-     const dy = Math.sin(angle) * distance;
-     pop.style.cssText = 'position:fixed;left:'+tapX+'px;top:'+tapY+'px;transform:translate(-50%,-50%);z-index:99999;padding:7px 10px;border:1px solid #62e6cf;border-radius:7px;background:rgba(4,25,28,.96);color:#cafff4;font:900 12px Arial,sans-serif;letter-spacing:.04em;box-shadow:0 0 16px #62e6cf88;pointer-events:none;white-space:nowrap;opacity:1;transition:transform .9s ease-out,opacity .9s ease-out';
-     document.body.appendChild(pop);
-     requestAnimationFrame(() => {
-       pop.style.transform = 'translate(calc(-50% + '+dx+'px),calc(-50% + '+dy+'px)) rotate('+(i*36)+'deg)';
-       pop.style.opacity = '0';
-     });
-     setTimeout(() => pop.remove(), 1000);
-   }
- }, {passive:true, capture:true});
-
-
-
-// Optional interface audio: short, quiet synth cues; no autoplay or background music.
+ // Optional interface audio: short, quiet synth cues; no autoplay or background music.
 (()=>{
  const toggle=document.getElementById('gkpSoundToggle');if(!toggle)return;
  let enabled=true,ctx=null,last=0;
@@ -445,53 +469,7 @@ h1, h2, h3, h4, h5, h6, a, .brand, .logo, .nav a, .section-title {
  paint();
 })();
 
-/* Auto-cycle through 30 distinct accessible colour themes every 2 seconds */
-(()=> {
- const themes=[
-  ["#102B24","#0B211B","#263D30","#E6A23C","#FFF2D8","#355347","#FFF8EA","#B9B49F","#C94C36"],
-  ["#10243A","#09182A","#1B3652","#55B8F0","#E4F5FF","#31516C","#F4FAFF","#A9C1D4","#E46B58"],
-  ["#32152F","#210D22","#512448","#F08BCB","#FFF0FA","#70405F","#FFF7FC","#D2AFC6","#F1A34A"],
-  ["#17324D","#0C2035","#244B68","#65D6C4","#E6FFF9","#37677A","#F2FFFC","#A9D1CB","#F0A36B"],
-  ["#3A2414","#25170D","#5A3A20","#E9B44C","#FFF2D1","#765333","#FFF9EB","#D4BE9C","#C65B3C"],
-  ["#241B4B","#171133","#382B69","#B6A0FF","#F2EEFF","#51447E","#FBF9FF","#C2B9DD","#F17A9B"],
-  ["#123B3A","#092927","#1D5550","#7BE0B5","#E9FFF5","#34756B","#F4FFF9","#AED3C5","#E5A34A"],
-  ["#40202A","#29131C","#63313E","#FF9B8A","#FFF0EC","#804B55","#FFF8F5","#D7B5B2","#F2C14E"],
-  ["#1B3040","#10202D","#29495C","#F2C14E","#FFF8DD","#426274","#F8FCFF","#B9C9D0","#E56B6F"],
-  ["#302B20","#1E1B14","#4B4330","#C7D36F","#F8F9E7","#676044","#FFFFF4","#C7C7A5","#D98236"],
-  ["#351C49","#21112F","#4C2C66","#D6A2F0","#FAF0FF","#694C7E","#FFFAFF","#C9B2D4","#F28C78"],
-  ["#103B50","#082738","#19556A","#53D8FB","#E8FAFF","#2E7184","#F4FDFF","#ABD3DE","#FFB36B"],
-  ["#3C241F","#251612","#5B3930","#F4A261","#FFF1E5","#805348","#FFFAF5","#D6B7A9","#D95D39"],
-  ["#193A2D","#0D261C","#28523D","#B8D98A","#F4FFE9","#426B4F","#FCFFF7","#C2D2B1","#E6A23C"],
-  ["#292D55","#191D39","#3C4374","#8FA8FF","#EEF1FF","#555E91","#FAFBFF","#BAC2E2","#F08A9D"],
-  ["#3A1735","#240D20","#5B2850","#F29AC2","#FFF0F7","#784367","#FFF9FC","#D5B1C6","#E8B04A"],
-  ["#173D48","#0B2933","#245765","#9AD7C8","#F0FFF9","#3D7880","#FAFFFD","#B6D2CC","#E6A23C"],
-  ["#39321B","#24200F","#554A27","#F0D36B","#FFF9DB","#76683A","#FFFFF0","#D5C99A","#D76A45"],
-  ["#202C36","#121B25","#344653","#A7DADC","#F1FFFF","#526A74","#FAFFFF","#BDCED0","#EF8354"],
-  ["#482B1E","#2D1A12","#69412D","#E8B07A","#FFF3E7","#8A5D43","#FFFAF4","#D8BCA5","#C85C45"],
-  ["#1A3B55","#0D263B","#27516E","#7BC8F6","#ECF8FF","#3E718E","#F8FCFF","#B4D0E0","#F2A65A"],
-  ["#382B48","#211A30","#514066","#C3A6E8","#F8F0FF","#6D5884","#FFFBFF","#CCBEDA","#E88C75"],
-  ["#17433C","#0B2B26","#246056","#80D6A8","#EDFFF4","#39796A","#F8FFF9","#B5D7C3","#E7A34B"],
-  ["#47212C","#2C131B","#683541","#F28C9B","#FFF0F2","#854C59","#FFFAFB","#D8B6BD","#E8B45B"],
-  ["#263A22","#172516","#3B552F","#C4D96B","#F7FFE8","#5B7447","#FCFFF6","#C8D4A9","#E68B43"],
-  ["#1B3451","#0D2037","#2B4C70","#72D6D0","#EDFFFF","#416C8B","#FAFFFF","#B7D4DA","#F4A261"],
-  ["#402D16","#281B0D","#5C421F","#F6C85F","#FFF7DF","#806034","#FFFCF1","#D7C39A","#D95D39"],
-  ["#302044","#1C122C","#46305F","#D5A6FF","#FAF0FF","#62477B","#FFFBFF","#C8B5D7","#F08B9D"],
-  ["#12404B","#082A34","#1C5B68","#64D9C7","#E9FFFC","#347984","#F7FFFF","#AED3D2","#F2A65A"],
-  ["#3B2929","#251919","#594040","#E6A6A1","#FFF2EF","#765656","#FFFAF8","#D4B9B5","#D9A441"]
- ];
- let index=0;
- const root=document.documentElement;
- function applyTheme(t){
-  const names=["--theme-bg","--theme-panel","--theme-card","--theme-accent","--theme-soft","--theme-line","--theme-text","--theme-muted","--theme-hot"];
-  names.forEach((name,i)=>root.style.setProperty(name,t[i]));
-  root.dataset.colourTheme=String(index+1);
- }
- applyTheme(themes[index]);
- if(!window.matchMedia("(prefers-reduced-motion: reduce)").matches){
-  window.setInterval(()=>{index=(index+1)%themes.length;applyTheme(themes[index]);}, 500);
- }
-})();
-
+/* Automatic flashing theme rotation disabled for visual comfort. */
 </script><a class="whatsapp-float" href="https://wa.me/918808068931" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp पर संपर्क करें" title="WhatsApp पर संपर्क करें">
 <svg viewBox="0 0 32 32" role="img" aria-hidden="true"><path d="M16.02 3.2A12.65 12.65 0 0 0 5.16 22.34L3.4 28.8l6.62-1.73A12.7 12.7 0 1 0 16.02 3.2Zm0 23.1c-1.97 0-3.9-.53-5.58-1.54l-.4-.24-3.93 1.03 1.05-3.83-.26-.42a10.45 10.45 0 1 1 9.12 5Zm5.74-7.83c-.31-.16-1.84-.91-2.13-1.02-.29-.1-.5-.16-.71.16-.21.31-.82 1.02-1 1.23-.19.21-.37.24-.68.08-.31-.16-1.32-.49-2.51-1.55-.93-.83-1.56-1.85-1.74-2.16-.18-.31-.02-.48.14-.64.14-.14.31-.37.47-.55.16-.18.21-.31.31-.52.1-.21.05-.39-.03-.55-.08-.16-.71-1.71-.97-2.34-.26-.61-.52-.53-.71-.54h-.6c-.21 0-.55.08-.84.39-.29.31-1.1 1.08-1.1 2.63s1.13 3.05 1.29 3.26c.16.21 2.22 3.39 5.38 4.75.75.32 1.34.51 1.8.65.76.24 1.45.21 2 .13.61-.09 1.84-.75 2.1-1.47.26-.73.26-1.34.18-1.47-.08-.13-.29-.21-.6-.37Z"/></svg>
 </a></body></html>
