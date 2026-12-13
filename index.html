@@ -226,6 +226,20 @@ footer{border-top-color:#355347;color:#B9B49F}
   .whatsapp-float{animation:none}
 }
 
+
+/* WhatsApp button: continuous full 360-degree rotation */
+@keyframes whatsappFullRotation {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+.whatsapp-float {
+  animation: whatsappFullRotation 2.5s linear infinite !important;
+  transform-origin: center center;
+}
+@media (prefers-reduced-motion: reduce) {
+  .whatsapp-float { animation: none !important; }
+}
+
 </style>
 </head>
 <body>
