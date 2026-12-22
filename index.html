@@ -644,6 +644,21 @@ body{perspective:none!important;transform:none!important;transform-style:flat!im
  .whatsapp-float{right:14px!important;bottom:calc(14px + env(safe-area-inset-bottom, 0px))!important}
 }
 </style>
+
+<style id="whatsapp-viewport-lock">
+html,body{perspective:none!important;transform:none!important;filter:none!important;contain:none!important}
+html>.whatsapp-float{
+ position:fixed!important;right:16px!important;bottom:calc(16px + env(safe-area-inset-bottom,0px))!important;
+ top:auto!important;left:auto!important;z-index:2147483647!important;
+ width:56px!important;height:56px!important;display:grid!important;place-items:center!important;
+ background:#25D366!important;color:#fff!important;border:2px solid #b9ffd0!important;
+ border-radius:50%!important;animation:none!important;transform:none!important;
+ transition:none!important;will-change:auto!important;touch-action:manipulation!important;
+ cursor:pointer!important;pointer-events:auto!important;
+}
+html>.whatsapp-float svg{width:30px!important;height:30px!important;fill:#fff!important}
+@media(max-width:650px){html>.whatsapp-float{right:14px!important;bottom:calc(14px + env(safe-area-inset-bottom,0px))!important;width:52px!important;height:52px!important}}
+</style>
 </head>
 <body>
 
@@ -764,4 +779,9 @@ document.addEventListener('DOMContentLoaded',()=>{const dp=document.querySelecto
  if(hero&&matchMedia('(hover:hover) and (pointer:fine)').matches){hero.addEventListener('pointermove',e=>{const r=hero.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;const title=hero.querySelector('h1');if(title)title.style.transform='translate3d('+(x*13)+'px,'+(y*10)+'px,65px) rotateX('+(-y*4)+'deg) rotateY('+(x*5)+'deg)'});hero.addEventListener('pointerleave',()=>{const title=hero.querySelector('h1');if(title)title.style.transform=''})}
 })();
 </script>
+
+<script id="whatsapp-viewport-lock-script">
+(()=>{const pin=()=>{const b=document.querySelector('body>.whatsapp-float, .whatsapp-float');if(!b)return;if(b.parentElement!==document.documentElement)document.documentElement.appendChild(b);b.style.setProperty('position','fixed','important');b.style.setProperty('right','16px','important');b.style.setProperty('bottom','calc(16px + env(safe-area-inset-bottom, 0px))','important');b.style.setProperty('top','auto','important');b.style.setProperty('left','auto','important');b.style.setProperty('z-index','2147483647','important');b.style.setProperty('animation','none','important');b.style.setProperty('transform','none','important');};if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',pin,{once:true});else pin();window.addEventListener('pageshow',pin);})();
+</script>
+
 </body></html>
