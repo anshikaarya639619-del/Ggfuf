@@ -659,6 +659,35 @@ html>.whatsapp-float{
 html>.whatsapp-float svg{width:30px!important;height:30px!important;fill:#fff!important}
 @media(max-width:650px){html>.whatsapp-float{right:14px!important;bottom:calc(14px + env(safe-area-inset-bottom,0px))!important;width:52px!important;height:52px!important}}
 </style>
+<style id="gkp-important-word-highlights">
+/* Clear visual hierarchy: highlight the words visitors should notice first. */
+:root{--word-accent:#8a641f;--word-wash:#f5edda;--word-ink:#211a0e}
+.hero .eyebrow,.topic-title{
+ display:inline-block!important;color:var(--word-accent)!important;
+ font-weight:800!important;letter-spacing:.16em!important;
+}
+.hero h1{color:#111!important}
+.sectionhead h2,.cta h2,.communitynote h3,.correction-panel h3{
+ color:#171717!important;font-weight:800!important;
+ text-decoration:underline;text-decoration-color:#c9a45b;
+ text-decoration-thickness:2px;text-underline-offset:7px;
+}
+.bio b,.creator-bio b,.profileinfo b,.storyform strong,.communitynote strong,
+.correction-panel strong,.editorial-note strong{
+ color:var(--word-accent)!important;font-weight:800!important;
+ background:linear-gradient(transparent 58%,#eadbb8 58%)!important;
+ padding:0 .08em!important;
+}
+.stats b{color:#171717!important;font-weight:850!important}
+.badge,.tag,.pill,.chip,.topic-chip.active,.sort.active{
+ font-weight:800!important;
+}
+button,.button,.navbtn,.profile-actions a{font-weight:800!important}
+::selection{background:#e8d7ae!important;color:#171717!important}
+@media(max-width:650px){
+ .sectionhead h2,.cta h2,.communitynote h3,.correction-panel h3{text-underline-offset:5px}
+}
+</style>
 </head>
 <body>
 
