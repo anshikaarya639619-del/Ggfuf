@@ -628,6 +628,22 @@ footer{background:#fff!important;border-top:1px solid #dcdcdc!important;color:#3
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 </style>
 
+<style id="whatsapp-viewport-fix">
+/* Keep the floating WhatsApp button attached to the viewport while scrolling.
+   A perspective on body creates a containing block for position:fixed children. */
+body{perspective:none!important;transform:none!important;transform-style:flat!important}
+.whatsapp-float{
+ position:fixed!important;
+ right:16px!important;
+ bottom:calc(16px + env(safe-area-inset-bottom, 0px))!important;
+ top:auto!important;left:auto!important;
+ z-index:2147483647!important;
+ animation:none!important;transform:none!important;
+}
+@media(max-width:650px){
+ .whatsapp-float{right:14px!important;bottom:calc(14px + env(safe-area-inset-bottom, 0px))!important}
+}
+</style>
 </head>
 <body>
 
