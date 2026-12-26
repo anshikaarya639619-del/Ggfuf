@@ -620,4 +620,15 @@ button,.button,.navbtn,.profile-actions a{font-weight:800!important}
 (()=>{const pin=()=>{const b=document.querySelector('body>.whatsapp-float, .whatsapp-float');if(!b)return;if(b.parentElement!==document.documentElement)document.documentElement.appendChild(b);b.style.setProperty('position','fixed','important');b.style.setProperty('right','16px','important');b.style.setProperty('bottom','calc(16px + env(safe-area-inset-bottom, 0px))','important');b.style.setProperty('top','auto','important');b.style.setProperty('left','auto','important');b.style.setProperty('z-index','2147483647','important');b.style.setProperty('animation','none','important');b.style.setProperty('transform','none','important');};if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',pin,{once:true});else pin();window.addEventListener('pageshow',pin);})();
 </script>
 
-</body></html>
+
+<!-- ANJALISU_95 TAP POPUP -->
+<style>
+#anjali-tap-toast{position:fixed;left:50%;bottom:calc(28px + env(safe-area-inset-bottom,0px));transform:translate(-50%,18px);z-index:2147483647;padding:12px 22px;border:1px solid #E6A23C;border-radius:999px;background:#102B24;color:#FFF2D8;font:800 16px/1.2 Arial,sans-serif;letter-spacing:.04em;box-shadow:0 8px 28px #0009,0 0 18px #E6A23C55;opacity:0;pointer-events:none;transition:opacity .16s ease,transform .16s ease}
+#anjali-tap-toast.show{opacity:1;transform:translate(-50%,0)}
+@media(prefers-reduced-motion:reduce){#anjali-tap-toast{transition:none}}
+</style>
+<div id="anjali-tap-toast" role="status" aria-live="polite">AnjaliSU_95</div>
+<script>
+(()=>{const toast=document.getElementById('anjali-tap-toast');if(!toast)return;let timer;document.addEventListener('click',()=>{toast.textContent='AnjaliSU_95';toast.classList.add('show');clearTimeout(timer);timer=setTimeout(()=>toast.classList.remove('show'),1700);},{capture:true});})();
+</script>
+\n</body></html>
