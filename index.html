@@ -621,14 +621,14 @@ button,.button,.navbtn,.profile-actions a{font-weight:800!important}
 </script>
 
 
-<!-- ANJALISU_95 TAP POPUP -->
+<!-- ANJALISU_95 TAP BURST -->
 <style>
-#anjali-tap-toast{position:fixed;left:50%;bottom:calc(28px + env(safe-area-inset-bottom,0px));transform:translate(-50%,18px);z-index:2147483647;padding:12px 22px;border:1px solid #E6A23C;border-radius:999px;background:#102B24;color:#FFF2D8;font:800 16px/1.2 Arial,sans-serif;letter-spacing:.04em;box-shadow:0 8px 28px #0009,0 0 18px #E6A23C55;opacity:0;pointer-events:none;transition:opacity .16s ease,transform .16s ease}
-#anjali-tap-toast.show{opacity:1;transform:translate(-50%,0)}
-@media(prefers-reduced-motion:reduce){#anjali-tap-toast{transition:none}}
+.anjali-tap-particle{position:fixed;left:0;top:0;z-index:2147483647;pointer-events:none;user-select:none;white-space:nowrap;color:#FFF2D8;font:900 13px/1 Arial,sans-serif;letter-spacing:.03em;text-shadow:0 1px 3px #000,0 0 9px #E6A23C;will-change:transform,opacity;animation:anjaliTapBurst .5s cubic-bezier(.16,.72,.25,1) forwards}
+@keyframes anjaliTapBurst{0%{opacity:1;transform:translate(-50%,-50%) scale(.7) rotate(0deg)}15%{opacity:1;transform:translate(calc(-50% + var(--dx)*.22),calc(-50% + var(--dy)*.22)) scale(1.12) rotate(var(--rot))}100%{opacity:0;transform:translate(calc(-50% + var(--dx)),calc(-50% + var(--dy))) scale(.65) rotate(var(--rot))}}
+@media(prefers-reduced-motion:reduce){.anjali-tap-particle{animation-duration:.5s}}
 </style>
-<div id="anjali-tap-toast" role="status" aria-live="polite">AnjaliSU_95</div>
-<script>
-(()=>{const toast=document.getElementById('anjali-tap-toast');if(!toast)return;let timer;document.addEventListener('click',()=>{toast.textContent='AnjaliSU_95';toast.classList.add('show');clearTimeout(timer);timer=setTimeout(()=>toast.classList.remove('show'),1700);},{capture:true});})();
+<script id="anjalisu-95-tap-burst">
+(()=>{let lastTouch=0;function burst(x,y){for(let i=0;i<12;i++){const p=document.createElement('span');p.className='anjali-tap-particle';p.textContent='AnjaliSU_95';const angle=(Math.PI*2*i/12)+(Math.random()-.5)*.38;const distance=65+Math.random()*105;p.style.left=x+'px';p.style.top=y+'px';p.style.setProperty('--dx',(Math.cos(angle)*distance)+'px');p.style.setProperty('--dy',(Math.sin(angle)*distance)+'px');p.style.setProperty('--rot',((Math.random()-.5)*55)+'deg');p.style.fontSize=(11+Math.random()*5)+'px';document.body.appendChild(p);p.addEventListener('animationend',()=>p.remove(),{once:true});setTimeout(()=>p.remove(),650);}}document.addEventListener('pointerdown',e=>{if(e.pointerType==='touch')lastTouch=Date.now();burst(e.clientX,e.clientY);},{capture:true,passive:true});document.addEventListener('click',e=>{if(Date.now()-lastTouch<700)return;burst(e.clientX,e.clientY);},{capture:true,passive:true});})();
 </script>
-\n</body></html>
+
+</body></html>
